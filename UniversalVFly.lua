@@ -28,7 +28,7 @@ local BANK_MAX = math.rad(42)
 local BANK_RATE = math.rad(95)
 local YAW_RATE = math.rad(48)
 local LIFT_AT_CRUISE = 1.15
-local CRUISE_SPEED = 80 -- aproximadamente 50 mph en escala de Roblox
+local CRUISE_SPEED = 50 -- aproximadamente 50 mph en escala de Roblox
 local DRAG = 0.12
 
 local gui = Instance.new("ScreenGui")
