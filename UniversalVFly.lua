@@ -28,7 +28,7 @@ local BANK_MAX = math.rad(42)
 local BANK_RATE = math.rad(95)
 local YAW_RATE = math.rad(48)
 local LIFT_AT_CRUISE = 1.0
-local CRUISE_SPEED = 50 -- aproximadamente 50 mph en escala de Roblox
+local CRUISE_SPEED = 35 -- aproximadamente 35 km/H en escala de Roblox
 local DRAG = 0.12
 
 local gui = Instance.new("ScreenGui")
@@ -208,7 +208,7 @@ RunService.Heartbeat:Connect(function(dt)
     local drag = -currentVelocity * (mass * DRAG)
     local speedRatio = math.clamp(forwardSpeed / CRUISE_SPEED,0,1.8)
     local liftFactor = math.clamp(speedRatio * speedRatio, 0, 1.5)
-    local liftMagnitude = mass * workspace.Gravity * LIFT_AT_CRUISE * liftFactor
+    local liftMagnitude = mass * workspace.Gravity * 1.8 * liftFactor
     local lift = root.CFrame.UpVector * liftMagnitude
     force.Force = thrust + drag + lift
 end)
